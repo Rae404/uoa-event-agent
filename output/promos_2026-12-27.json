@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "title": "本周特价",
+    "store": "paknsave",
+    "date_start": "2026-12-21",
+    "date_end": "2026-12-27",
+    "url": "https://www.paknsave.co.nz/shop/deals?pg=1",
+    "description": null,
+    "scraped_at": "2026-12-27T22:50:01.135594"
+  },
+  {
+    "title": "本周特价",
+    "store": "newworld",
+    "date_start": "2026-12-21",
+    "date_end": "2026-12-27",
+    "url": "https://www.newworld.co.nz/shop/specials",
+    "description": null,
+    "scraped_at": "2026-12-27T22:50:07.030812"
+  }
+]
